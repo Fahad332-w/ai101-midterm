@@ -1,10 +1,33 @@
 # AI Use Note
 
-I used ChatGPT to help create the Student Task Planner, revise the code and prepare documentation. I uploaded the initial and revised files to GitHub and tested the live site. I adopted the revision to prevent empty tasks and improve the mobile layout. I checked task addition, completion, empty input, repeated use, keyboard submission and mobile use.
+Name: Fahad alharbi
 
-## Prompt history
-The app was developed through a guided conversation rather than two standalone coding prompts. The following are reconstructed prompt examples, not exact historical quotes. I should not present them as exact prompts unless I actually send them to the AI.
+## AI Tool Used
 
-Initial prompt example: Create a simple Student Task Planner for college students using HTML, CSS and JavaScript. Allow students to add tasks and mark them as complete.
+I used ChatGPT to create and improve my Student Task Planner using HTML, CSS, and JavaScript.
 
-Follow-up prompt example: Improve the planner so empty tasks cannot be added. Show a clear error message, return focus to the input and improve the layout on narrow screens.
+## Initial Review Prompt
+
+Review my Student Task Planner and suggest an improvement that helps college students track their completed tasks.
+
+## Follow-up Prompt
+
+Add a progress bar and a completed task counter to my Student Task Planner. Make them update automatically and work on mobile devices.
+
+## Improvements Made
+
+- Prevented users from adding empty tasks.
+- Added a clear error message.
+- Improved the mobile layout.
+- Added an automatic progress bar.
+- Added a completed task counter.
+
+## My Contribution
+
+I uploaded the code to GitHub, tested the live website, checked the features, and collected screenshots as evidence.
+
+## Results
+
+The planner now helps college students organize their tasks and track their progress. The progress bar and counter update when tasks are marked as complete or incomplete.
+
+The original app was created through a guided conversation with ChatGPT. The two prompts above are the actual prompts used for the latest improvement.
